@@ -66,6 +66,7 @@ extern void ProcUptimeInit(void);
 extern void ProcFsCacheInit(void);
 
 extern void ProcFdInit(void);
+void ProcFsLedInit(void);
 
 #ifdef __cplusplus
 #if __cplusplus

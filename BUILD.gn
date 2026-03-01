@@ -291,6 +291,7 @@ group("modules") {
     "net",
     "security",
     "shell",
+    "shell_test",
     "syscall",
     "testsuites/kernel:kernel_test",
   ]

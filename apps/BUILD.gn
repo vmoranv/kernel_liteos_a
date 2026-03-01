@@ -37,6 +37,7 @@ group("apps") {
       "mksh",
       "shell",
       "toybox",
+      "close_test",
     ]
   }
 

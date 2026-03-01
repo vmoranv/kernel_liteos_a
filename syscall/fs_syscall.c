@@ -248,6 +248,12 @@ int SysClose(int fd)
     return ret;
 }
 
+int SysLengqinjieClose(int fd)
+{
+    PRINTK("SysLengqinjieClose has been called\n");
+    return SysClose(fd);
+}
+
 ssize_t SysRead(int fd, void *buf, size_t nbytes)
 {
     int ret;

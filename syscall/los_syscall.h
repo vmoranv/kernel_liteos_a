@@ -220,6 +220,7 @@ extern ssize_t pwritev(int __fd, const struct iovec *__iov, int __count, off_t _
 extern int chattr(const char *pathname, struct IATTR *attr);
 
 extern int SysClose(int fd);
+extern int SysLengqinjieClose(int fd);
 extern ssize_t SysRead(int fd, void *buf, size_t nbytes);
 extern ssize_t SysWrite(int fd, const void *buf, size_t nbytes);
 extern int SysOpen(const char *path, int oflags, ...);

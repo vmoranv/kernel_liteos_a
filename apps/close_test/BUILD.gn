@@ -1,0 +1,9 @@
+import("//kernel/liteos_a/liteos.gni")
+
+executable("close_test") {
+  sources = [ "close_test.c" ]
+
+  deps = []
+
+  include_dirs = []
+}

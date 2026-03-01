@@ -1,0 +1,13 @@
+import("//kernel/liteos_a/liteos.gni")
+
+module_switch = defined(LOSCFG_SHELL)
+module_name = get_path_info(rebase_path("."), "name")
+kernel_module(module_name) {
+  sources = [ "shell_test.c" ]
+
+  public_configs = [ ":public" ]
+}
+
+config("public") {
+  include_dirs = []
+}
